@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Werror -O3  -DOPENFHE_VERSION=1.2.3 -Wno-parentheses -DMATHBACKEND=4 -Wno-unknown-pragmas -O3 -DNDEBUG CMakeFiles/external-prng.dir/examples/external-prng.cpp.o -o ../../bin/examples/core/external-prng  -Wl,-rpath,/mnt/c/Users/anisha.mukherjee/Downloads/MODHE-DPadHE/MODHE-DPadHE/build-rankadapt/lib ../../lib/libOPENFHEcore.so.1.2.3 -ldl 
